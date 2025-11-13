@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municipalidad - Trámites y Servicios</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-landmark"></i>
+                <div>
+                    <h1>Municipalidad</h1>
+                    <span>Servicios al Ciudadano</span>
+                </div>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="#tramites" class="nav-link active">
+                            Trámites <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="#registro-civil" class="dropdown-link">
+                                <i class="fas fa-user-circle"></i>
+                                <span>Registro Civil</span>
+                            </a>
+                            <a href="#programas-sociales" class="dropdown-link">
+                                <i class="fas fa-hands-helping"></i>
+                                <span>Programas Sociales</span>
+                            </a>
+                            <a href="#rentas" class="dropdown-link">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <span>Rentas</span>
+                            </a>
+                            <a href="#desarrollo-urbano" class="dropdown-link">
+                                <i class="fas fa-building"></i>
+                                <span>Desarrollo Urbano</span>
+                            </a>
+                            <a href="#desarrollo-economico" class="dropdown-link">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Desarrollo Económico</span>
+                            </a>
+                            <a href="#secretaria" class="dropdown-link">
+                                <i class="fas fa-file-contract"></i>
+                                <span>Secretaría General</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li><a href="#oficinas" class="nav-link">Oficinas</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">Servicio al Ciudadano</div>
+                <h1>Trámites Municipales <span class="highlight">Simplificados</span></h1>
+                <p>Encuentra toda la información que necesitas para realizar tus trámites municipales de manera rápida y sencilla.</p>
+                <div class="hero-actions">
+                    <a href="#tramites" class="btn btn-primary">
+                        <i class="fas fa-search"></i>
+                        Ver Trámites
+                    </a>
+                    <a href="#oficinas" class="btn btn-secondary">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Encuentra tu Oficina
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">6+</span>
+                        <span class="stat-label">Áreas de Trámites</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label">Trámites Disponibles</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Información Actualizada</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Documentos</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-users"></i>
+                    <span>Atención Personalizada</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-clock"></i>
+                    <span>Horarios Flexibles</span>
+                </div>
+                <div class="main-visual">
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Access -->
+    <section class="quick-access">
+        <div class="container">
+            <h2 class="section-subtitle">Acceso Rápido</h2>
+            <div class="quick-grid">
+                <a href="#registro-civil" class="quick-card">
+                    <div class="quick-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Registro Civil</h3>
+                    <p>Actas de nacimiento, matrimonio y DNI</p>
+                    <span class="quick-arrow">→</span>
+                </a>
+                <a href="#programas-sociales" class="quick-card">
+                    <div class="quick-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Programas Sociales</h3>
+                    <p>Vaso de leche, empadronamiento</p>
+                    <span class="quick-arrow">→</span>
+                </a>
+                <a href="#rentas" class="quick-card">
+                    <div class="quick-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Rentas</h3>
+                    <p>Pago de impuestos y autovalúo</p>
+                    <span class="quick-arrow">→</span>
+                </a>
+                <a href="#desarrollo-urbano" class="quick-card">
+                    <div class="quick-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Desarrollo Urbano</h3>
+                    <p>Licencias y certificados</p>
+                    <span class="quick-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Áreas de Trámites Section -->
+    <section id="tramites" class="areas">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Áreas de Trámites</h2>
+                <p class="section-description">Selecciona el área de tu interés para ver los trámites disponibles y sus procedimientos</p>
+            </div>
+
+            <!-- Oficina de Registro Civil -->
+            <div id="registro-civil" class="area-section">
+                <div class="area-header">
+                    <div class="area-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="area-info">
+                        <h2>Registro Civil</h2>
+                        <div class="area-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-user"></i>
+                                <span>Emilia Villanueva Arihuela</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-phone"></i>
+                                <span>992276508</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Jueves y viernes en las tardes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tramites-grid">
+                    <!-- Rectificación de Actas -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Rectificación de Actas de Nacimiento</h3>
+                            <span class="badge badge-primary">Administrativo</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Rectificación administrativa de apellidos y datos de los padres en actas de nacimiento.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>Solicitud firmada</li>
+                                    <li>Acta de nacimiento original</li>
+                                    <li>DNI del solicitante</li>
+                                    <li>Acta de nacimiento del padre o madre (según corresponda)</li>
+                                    <li>Documento que acredite el error</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Presentar solicitud por mesa de partes
+                                        <span class="step-detail">Llenar formato de solicitud disponible en la oficina</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Revisión documentaria
+                                        <span class="step-detail">La oficina verifica la documentación presentada</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Proceso de rectificación
+                                        <span class="step-detail">Se realiza la corrección en el registro civil</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Entrega del acta rectificada
+                                        <span class="step-detail">Retiro del documento actualizado</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section warning">
+                                <h4>⚠️ Importante</h4>
+                                <p>La rectificación del <strong>nombre del titular</strong> del acta <strong>NO</strong> se puede realizar de forma administrativa, requiere proceso judicial.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 3-5 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Consultar en oficina</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reposición de Actas -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Reposición de Actas</h3>
+                            <span class="badge badge-success">Urgente</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Reposición de actas de nacimiento, matrimonio u otras que hayan sido deterioradas, quemadas o desaparecidas.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>Acta antigua (aunque esté deteriorada)</li>
+                                    <li>DNI del solicitante</li>
+                                    <li>Dos testigos con DNI</li>
+                                    <li>Documento que acredite la pérdida (si aplica)</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Presentar documentación
+                                        <span class="step-detail">Acta antigua y documentos de identidad</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Declaración de testigos
+                                        <span class="step-detail">Los testigos confirman la veracidad de la información</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Verificación en registros
+                                        <span class="step-detail">Se consulta en los archivos municipales</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Emisión del duplicado
+                                        <span class="step-detail">Expedición del nuevo documento</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section tip">
+                                <h4>💡 Tip Importante</h4>
+                                <p>Si el acta fue perdida por desastres naturales o situaciones de terrorismo, se aplican procedimientos especiales.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 1-2 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Consultar en oficina</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campañas de DNI -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Campañas de DNI</h3>
+                            <span class="badge badge-info">Temporal</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Campañas especiales para inscripción y entrega de DNI, incluyendo DNI virtual.</p>
+                            
+                            <div class="info-section">
+                                <h4>📅 Próxima Campaña</h4>
+                                <div class="campaign-info">
+                                    <div class="campaign-date">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        <strong>11 de Noviembre</strong>
+                                    </div>
+                                    <p>Inscripción y entrega de DNI temporal</p>
+                                </div>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Inscripción en campaña
+                                        <span class="step-detail">Registro de datos personales</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Toma de fotografías y huellas
+                                        <span class="step-detail">Proceso biométrico</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Entrega de DNI temporal
+                                        <span class="step-detail">Documento provisional mientras procesan el definitivo</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Curso de DNI virtual
+                                        <span class="step-detail">Capacitación para uso del DNI electrónico</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>🎯 Servicios Adicionales</h4>
+                                <ul class="services-list">
+                                    <li>Inscripción de menores de edad</li>
+                                    <li>Actualización de datos</li>
+                                    <li>DNI para personas adultas mayores</li>
+                                    <li>Asesoría en trámites virtuales</li>
+                                </ul>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Duración campaña: 1 día</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Según tipo de DNI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Oficina de Programas Sociales -->
+            <div id="programas-sociales" class="area-section">
+                <div class="area-header">
+                    <div class="area-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <div class="area-info">
+                        <h2>Programas Sociales e Inclusión</h2>
+                        <div class="area-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-user"></i>
+                                <span>Karen Medrano Orosco</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-phone"></i>
+                                <span>932275996</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tramites-grid">
+                    <!-- Programa Vaso de Leche -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Programa Vaso de Leche</h3>
+                            <span class="badge badge-primary">Alimentario</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Programa de apoyo alimentario dirigido a familias en situación de vulnerabilidad.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>DNI del solicitante y familiares</li>
+                                    <li>Constancia de domicilio</li>
+                                    <li>Ficha socioeconómica actualizada</li>
+                                    <li>Fotos tamaño carnet</li>
+                                    <li>Recibo de servicios básicos</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Solicitud de inscripción
+                                        <span class="step-detail">Presentar documentación completa en la oficina</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Evaluación socioeconómica
+                                        <span class="step-detail">Análisis de la situación familiar</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Visita domiciliaria
+                                        <span class="step-detail">Verificación de condiciones de vivienda</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Aprobación y asignación
+                                        <span class="step-detail">Inclusión en el programa y asignación de beneficios</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 7-10 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Gratuito</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- OMAPED - Carnet CONADIS -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Carnet CONADIS</h3>
+                            <span class="badge badge-success">Discapacidad</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Tramitación del carnet de discapacidad para acceso a beneficios y programas especiales.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>Certificado médico oficial</li>
+                                    <li>DNI original y copia</li>
+                                    <li>Fotos tamaño carnet</li>
+                                    <li>Evaluación de discapacidad</li>
+                                    <li>Solicitud debidamente llenada</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Evaluación médica
+                                        <span class="step-detail">Obtención de certificado médico especializado</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Registro de información
+                                        <span class="step-detail">Completar formularios en OMAPED</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Validación de documentos
+                                        <span class="step-detail">Revisión por parte del equipo técnico</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Emisión del carnet
+                                        <span class="step-detail">Entrega del carnet de discapacidad</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section tip">
+                                <h4>💡 Beneficios</h4>
+                                <p>El carnet CONADIS permite acceso a programas de salud, educación, transporte y otros beneficios estatales.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 15-20 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Gratuito</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Empadronamiento ULE -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Empadronamiento ULE</h3>
+                            <span class="badge badge-info">Social</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Clasificación Socioeconómica para acceso a programas sociales del Estado.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>DNI de todos los integrantes de la familia</li>
+                                    <li>Recibos de luz y agua actualizados</li>
+                                    <li>Constancia de domicilio</li>
+                                    <li>Información de ingresos familiares</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Solicitud ciudadana
+                                        <span class="step-detail">Solicitar el empadronamiento en la oficina</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Coordinación de visita
+                                        <span class="step-detail">Programación de empadronamiento domiciliario</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Empadronamiento domiciliario
+                                        <span class="step-detail">Visita obligatoria con georreferenciación</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Clasificación socioeconómica
+                                        <span class="step-detail">Determinación de CSE y derivación a programas</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section warning">
+                                <h4>⚠️ Importante</h4>
+                                <p>El empadronamiento debe realizarse en el domicilio real para verificación de condiciones de vida.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 10-15 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Gratuito</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Oficina de Rentas -->
+            <div id="rentas" class="area-section">
+                <div class="area-header">
+                    <div class="area-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <div class="area-info">
+                        <h2>Rentas</h2>
+                        <div class="area-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-user"></i>
+                                <span>Bella Rosario Bastidas López</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-phone"></i>
+                                <span>934003360</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tramites-grid">
+                    <!-- Pago de Impuestos -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Pago de Impuestos Prediales</h3>
+                            <span class="badge badge-primary">Tributario</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Pago del impuesto predial y autovalúo de propiedades urbanas y rurales.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>DNI del propietario</li>
+                                    <li>Recibo de autovalúo actual</li>
+                                    <li>Número de partida registral</li>
+                                    <li>Dirección exacta del predio</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Consulta de deuda
+                                        <span class="step-detail">Verificar monto a pagar en ventanilla</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Pago en caja
+                                        <span class="step-detail">Realizar el pago en efectivo o con tarjeta</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Emisión de recibo
+                                        <span class="step-detail">Obtención del comprobante de pago oficial</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Actualización de registros
+                                        <span class="step-detail">Registro del pago en sistema municipal</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section tip">
+                                <h4>💡 Métodos de Pago</h4>
+                                <p>Disponible pago en efectivo, tarjetas débito/crédito, y transferencias bancarias.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 15-30 minutos</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Según avalúo de propiedad</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campañas Tributarias -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Campañas de Descuentos</h3>
+                            <span class="badge badge-success">Promocional</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Amnistías tributarias y descuentos especiales en intereses moratorios.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Beneficios Actuales</h4>
+                                <ul class="requirements-list">
+                                    <li>100% de descuento en intereses moratorios</li>
+                                    <li>Facilidades de pago en cuotas</li>
+                                    <li>Amnistía para deudas antiguas</li>
+                                    <li>Descuentos por pronto pago</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Consulta de beneficios
+                                        <span class="step-detail">Verificar descuentos aplicables a tu caso</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Cálculo de nuevo monto
+                                        <span class="step-detail">Recálculo con descuentos aplicados</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Acogimiento al beneficio
+                                        <span class="step-detail">Solicitar aplicación de descuentos</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Pago con descuento
+                                        <span class="step-detail">Realizar pago con los beneficios aplicados</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section warning">
+                                <h4>📅 Vigencia</h4>
+                                <p>Las campañas tienen fechas límite específicas. Consulta las fechas vigentes en la oficina.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 20-40 minutos</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Ahorro: Hasta 100% en intereses</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desarrollo Urbano y Catastro -->
+            <div id="desarrollo-urbano" class="area-section">
+                <div class="area-header">
+                    <div class="area-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="area-info">
+                        <h2>Desarrollo Urbano y Catastro</h2>
+                        <div class="area-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-user"></i>
+                                <span>Sheyla</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-phone"></i>
+                                <span>918382583</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tramites-grid">
+                    <!-- Certificado de Posesión -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Certificado de Posesión</h3>
+                            <span class="badge badge-primary">Propiedad</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Certificación que acredita la posesión de un terreno o propiedad.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>DNI del solicitante</li>
+                                    <li>Croquis de ubicación</li>
+                                    <li>Documentos que acrediten la posesión</li>
+                                    <li>Recibos de servicios básicos</li>
+                                    <li>Fotos de la propiedad</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Solicitud formal
+                                        <span class="step-detail">Presentar documentación completa</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Inspección técnica
+                                        <span class="step-detail">Visita de verificación a la propiedad</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Análisis catastral
+                                        <span class="step-detail">Verificación en registros municipales</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Emisión del certificado
+                                        <span class="step-detail">Expedición del documento oficial</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 10-15 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Consultar en oficina</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Licencia de Edificación -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Licencia de Edificación</h3>
+                            <span class="badge badge-info">Construcción</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Autorización para construcción, ampliación o modificación de edificaciones.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>Planos arquitectónicos aprobados</li>
+                                    <li>Estudio de suelos</li>
+                                    <li>Memoria descriptiva del proyecto</li>
+                                    <li>Certificado de propiedad</li>
+                                    <li>DNI del propietario y arquitecto</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Presentación de expediente
+                                        <span class="step-detail">Entrega de documentación técnica completa</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Revisión técnica
+                                        <span class="step-detail">Evaluación de cumplimiento de normas</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Correcciones (si aplica)
+                                        <span class="step-detail">Ajustes según observaciones técnicas</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Emisión de licencia
+                                        <span class="step-detail">Aprobación final y entrega de licencia</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section tip">
+                                <h4>🏗️ Modalidad B</h4>
+                                <p>Para construcciones menores existe una modalidad simplificada con requisitos reducidos.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 20-30 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Según dimensiones del proyecto</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desarrollo Económico -->
+            <div id="desarrollo-economico" class="area-section">
+                <div class="area-header">
+                    <div class="area-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="area-info">
+                        <h2>Desarrollo Económico</h2>
+                        <div class="area-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-user"></i>
+                                <span>Mónica Molina Chuquillanqui</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-phone"></i>
+                                <span>914719904</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tramites-grid">
+                    <!-- Formalización de Organizaciones -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Formalización de Organizaciones Comunales</h3>
+                            <span class="badge badge-primary">Comunitario</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Proceso de registro y legalización de organizaciones sociales y comunales.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos</h4>
+                                <ul class="requirements-list">
+                                    <li>Acta de constitución</li>
+                                    <li>Estatuto de la organización</li>
+                                    <li>Relación de miembros fundadores</li>
+                                    <li>Plan de trabajo anual</li>
+                                    <li>DNI de todos los miembros directivos</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Asesoría inicial
+                                        <span class="step-detail">Orientación sobre requisitos y proceso</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Elaboración de documentos
+                                        <span class="step-detail">Preparación de acta y estatutos</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Presentación de expediente
+                                        <span class="step-detail">Entrega de documentación completa</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Registro oficial
+                                        <span class="step-detail">Inscripción en registro municipal</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 15-20 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Gratuito</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Denuncias Ambientales -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Denuncias Ambientales</h3>
+                            <span class="badge badge-success">Ambiental</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Recepción y seguimiento de denuncias por afectaciones al medio ambiente.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Requisitos para Denuncia</h4>
+                                <ul class="requirements-list">
+                                    <li>Descripción detallada del hecho</li>
+                                    <li>Ubicación exacta del problema</li>
+                                    <li>Fotos o videos como evidencia</li>
+                                    <li>Datos de contacto del denunciante</li>
+                                    <li>DNI del denunciante</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Registro de denuncia
+                                        <span class="step-detail">Formalización de la queja o denuncia</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Verificación inicial
+                                        <span class="step-detail">Análisis de la información proporcionada</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Inspección en campo
+                                        <span class="step-detail">Visita técnica de verificación</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Seguimiento y resolución
+                                        <span class="step-detail">Medidas correctivas y cierre del caso</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section warning">
+                                <h4>🔍 Importante</h4>
+                                <p>Las denuncias pueden ser anónimas, pero contar con datos de contacto facilita el seguimiento.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo estimado: 5-10 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Gratuito</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secretaría General -->
+            <div id="secretaria" class="area-section">
+                <div class="area-header">
+                    <div class="area-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <div class="area-info">
+                        <h2>Secretaría General</h2>
+                        <div class="area-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tramites-grid">
+                    <!-- Recepción de Documentos -->
+                    <div class="tramite-card">
+                        <div class="card-header">
+                            <h3>Recepción de Documentos</h3>
+                            <span class="badge badge-primary">General</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-description">Punto de entrada para reclamos, solicitudes y peticiones formales dirigidas a la municipalidad.</p>
+                            
+                            <div class="info-section">
+                                <h4>📋 Tipos de Documentos Aceptados</h4>
+                                <ul class="requirements-list">
+                                    <li>Solicitudes administrativas</li>
+                                    <li>Reclamos y quejas</li>
+                                    <li>Peticiones de información</li>
+                                    <li>Documentos para otras oficinas</li>
+                                    <li>Oficios y comunicaciones</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>⚡ Procedimiento Paso a Paso</h4>
+                                <ol class="procedure-list">
+                                    <li>
+                                        <strong>Paso 1:</strong> Recepción en mesa de partes
+                                        <span class="step-detail">Registro inicial del documento</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 2:</strong> Clasificación y registro
+                                        <span class="step-detail">Asignación de número de expediente</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 3:</strong> Derivación al área correspondiente
+                                        <span class="step-detail">Envío a la oficina competente</span>
+                                    </li>
+                                    <li>
+                                        <strong>Paso 4:</strong> Seguimiento y respuesta
+                                        <span class="step-detail">Coordinación para respuesta formal</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="info-section tip">
+                                <h4>📞 Comunicación</h4>
+                                <p>La Secretaría General responde a solicitudes y oficios en coordinación con Alcaldía.</p>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="time-estimate">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Tiempo de respuesta: 5-15 días hábiles</span>
+                                </div>
+                                <div class="cost-estimate">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Costo: Gratuito</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oficinas Section -->
+    <section id="oficinas" class="oficinas">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Oficinas Municipales</h2>
+                <p class="section-description">Encuentra la información de contacto y horarios de nuestras oficinas</p>
+            </div>
+            <div class="oficinas-grid">
+                <div class="oficina-item">
+                    <div class="oficina-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Registro Civil</h3>
+                    <p>Emilia Villanueva Arihuela</p>
+                    <span class="oficina-telefono">992276508</span>
+                    <div class="oficina-horario">
+                        <i class="fas fa-clock"></i>
+                        <span>Jueves y viernes en las tardes</span>
+                    </div>
+                </div>
+                <div class="oficina-item">
+                    <div class="oficina-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Programas Sociales</h3>
+                    <p>Karen Medrano Orosco</p>
+                    <span class="oficina-telefono">932275996</span>
+                    <div class="oficina-horario">
+                        <i class="fas fa-clock"></i>
+                        <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                    </div>
+                </div>
+                <div class="oficina-item">
+                    <div class="oficina-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Rentas</h3>
+                    <p>Bella Rosario Bastidas López</p>
+                    <span class="oficina-telefono">934003360</span>
+                    <div class="oficina-horario">
+                        <i class="fas fa-clock"></i>
+                        <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                    </div>
+                </div>
+                <div class="oficina-item">
+                    <div class="oficina-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Desarrollo Urbano</h3>
+                    <p>Sheyla</p>
+                    <span class="oficina-telefono">918382583</span>
+                    <div class="oficina-horario">
+                        <i class="fas fa-clock"></i>
+                        <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                    </div>
+                </div>
+                <div class="oficina-item">
+                    <div class="oficina-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Desarrollo Económico</h3>
+                    <p>Mónica Molina Chuquillanqui</p>
+                    <span class="oficina-telefono">914719904</span>
+                    <div class="oficina-horario">
+                        <i class="fas fa-clock"></i>
+                        <span>Lunes a viernes 8:00 am - 5:00 pm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-description">¿Tienes dudas? Contáctanos directamente</p>
+            </div>
+            <div class="contacto-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto General</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Correo Electrónico</strong>
+                            <p>Sanjuandeiscos2023@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Horario de Atención</strong>
+                            <p>Lunes a Viernes: 8:00 am - 1:00 pm / 2:00 pm - 5:00 pm</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Dirección</strong>
+                            <p>Municipalidad Distrital</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envíanos un Mensaje</h3>
+                    <form id="mensajeForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Selecciona una oficina</option>
+                                <option value="registro-civil">Registro Civil</option>
+                                <option value="programas-sociales">Programas Sociales</option>
+                                <option value="rentas">Rentas</option>
+                                <option value="desarrollo-urbano">Desarrollo Urbano</option>
+                                <option value="desarrollo-economico">Desarrollo Económico</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Municipalidad</h3>
+                    <p>Servicios y trámites al ciudadano</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#tramites">Trámites</a></li>
+                        <li><a href="#oficinas">Oficinas</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-envelope"></i> Sanjuandeiscos2023@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Municipalidad. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
